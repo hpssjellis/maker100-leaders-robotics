@@ -404,6 +404,7 @@ Very hard to compare a class set of 15 × $38.90 USD = $583.50 USD with a class 
 5. The original XiaoEsp32s3 and RAK2270 research: [https://github.com/hpssjellis/mcu-stable-edu-launch](https://github.com/hpssjellis/mcu-stable-edu-launch)
 6. TinyMLjs: [https://github.com/hpssjellis/tinyMLjs](https://github.com/hpssjellis/tinyMLjs)
 7. RocksettaTinyML Library: [https://github.com/hpssjellis/RocksettaTinyML](https://github.com/hpssjellis/RocksettaTinyML)
+8. [Awesome Embodied AI](https://github.com/fendouai/awesome-embodied-ai) — Bilingual index of robotics projects, hardware and simulation software.
 
 ---
 
